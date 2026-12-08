@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:background="@color/bg_warm">
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Задайте диапазон угадывания"
+        android:textColor="@color/text_dark"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:letterSpacing="-0.02"
+        android:gravity="center"
+        android:layout_marginBottom="36dp"/>
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Минимальное число"
+        android:textColor="#666666"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"
+        android:layout_marginStart="4dp"/>
+
+    <EditText
+        android:id="@+id/etMin"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:hint="0"
+        android:textColorHint="#AAAAAA"
+        android:textColor="@color/text_dark"
+        android:textSize="18sp"
+        android:background="@drawable/bg_edittext"
+        android:inputType="number"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Максимальное число"
+        android:textColor="#666666"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"
+        android:layout_marginStart="4dp"/>
+
+    <EditText
+        android:id="@+id/etMax"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:hint="100"
+        android:textColorHint="#AAAAAA"
+        android:textColor="@color/text_dark"
+        android:textSize="18sp"
+        android:background="@drawable/bg_edittext"
+        android:inputType="number"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:layout_marginBottom="40dp"/>
+
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnStart"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Начать игру"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.05"
+        android:background="@drawable/bg_button"
+        android:textColor="@android:color/white"/>
+
+    <EditText
+        android:id="@+id/etSecretNumber"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:hint="Число, которое я 'типо' загадал"
+        android:textColorHint="#AAAAAA"
+        android:textColor="@color/text_dark"
+        android:textSize="18sp"
+        android:background="@drawable/bg_edittext"
+        android:inputType="number"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:layout_marginTop="100dp"/>
+
+
+</LinearLayout>

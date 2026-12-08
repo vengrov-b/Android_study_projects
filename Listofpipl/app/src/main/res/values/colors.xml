@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Основной фон экрана (оставляем теплый светлый зелено-желтый) -->
+    <color name="colorBackground">#F1F8E9</color>
+
+    <!-- Цвет кнопки (оставляем салатовый) -->
+    <color name="colorButton">#8BC34A</color>
+    <color name="colorButtonText">#FFFFFF</color>
+
+    <!-- Акцентный цвет для линий полей ввода -->
+    <color name="colorAccentLine">#7CB342</color>
+
+    <!-- Цвет текста в списке — теперь ЧЕРНЫЙ -->
+    <color name="colorTextPrimary">#000000</color>
+
+    <!-- Фон элемента списка по умолчанию (оставляем светлый) -->
+    <color name="colorItemBackground">#F9FBE7</color>
+
+    <!-- Цвет выделения элемента при нажатии — теперь СВЕТЛО-ЖЕЛТЫЙ -->
+    <color name="colorItemSelected">#FFF59D</color>
+
+    <!-- Цвет разделителя списка (оставляем) -->
+    <color name="colorDivider">#C5E1A5</color>
+</resources>

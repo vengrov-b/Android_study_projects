@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1E1410"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- КАРТОЧКА -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#2E211B"
+            android:padding="24dp">
+
+            <!-- Заголовок -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Сложение чисел"
+                android:textColor="#FBEFE0"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Введите два числа и нажмите «Сложить»"
+                android:textColor="#B79B85"
+                android:textSize="13sp" />
+
+            <!-- Первое поле -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="Первое число"
+                android:textColor="#B79B85"
+                android:textSize="12sp" />
+
+            <EditText
+                android:id="@+id/firstNumber"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:background="#261A15"
+                android:hint="0"
+                android:inputType="numberDecimal"
+                android:padding="14dp"
+                android:textColor="#FBEFE0"
+                android:textColorHint="#B79B85"
+                android:textSize="16sp" />
+
+            <!-- Второе поле -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="Второе число"
+                android:textColor="#B79B85"
+                android:textSize="12sp" />
+
+            <EditText
+                android:id="@+id/secondNumber"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:background="#261A15"
+                android:hint="0"
+                android:inputType="numberDecimal"
+                android:padding="14dp"
+                android:textColor="#FBEFE0"
+                android:textColorHint="#B79B85"
+                android:textSize="16sp" />
+
+            <!-- Кнопка -->
+            <Button
+                android:id="@+id/addButton"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="22dp"
+                android:backgroundTint="#E8804A"
+                android:text="Сложить"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <!-- Разделитель -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="3dp"
+                android:layout_marginTop="22dp"
+                android:background="#4A342A" />
+
+            <!-- Результат -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="Результат"
+                android:textColor="#B79B85"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/resultValue"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:gravity="center"
+                android:text="—"
+                android:textColor="#FBEFE0"
+                android:textSize="34sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/statusLabel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:gravity="center"
+                android:text=" "
+                android:textColor="#B79B85"
+                android:textSize="12sp" />
+
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

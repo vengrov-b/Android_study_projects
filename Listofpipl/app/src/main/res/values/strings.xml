@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">ListPipl App</string>
+
+    <!-- Новый текст кнопки -->
+    <string name="btn_action_text">Сгенерировать или добавить введенного</string>
+
+    <string name="hint_name">Имя</string>
+    <string name="hint_surname">Фамилия</string>
+
+    <string-array name="first_names">
+        <item>Иван</item>
+        <item>Александр</item>
+        <item>Дмитрий</item>
+        <item>Сергей</item>
+        <item>Андрей</item>
+        <item>Алексей</item>
+        <item>Максим</item>
+        <item>Евгений</item>
+        <item>Михаил</item>
+        <item>Николай</item>
+        <item>Владимир</item>
+        <item>Павел</item>
+    </string-array>
+
+    <string-array name="last_names">
+        <item>Иванов</item>
+        <item>Смирнов</item>
+        <item>Кузнецов</item>
+        <item>Попов</item>
+        <item>Васильев</item>
+        <item>Петров</item>
+        <item>Соколов</item>
+        <item>Михайлов</item>
+        <item>Новиков</item>
+        <item>Федоров</item>
+        <item>Морозов</item>
+        <item>Волков</item>
+    </string-array>
+</resources>

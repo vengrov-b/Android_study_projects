@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#1B5E20</color>
+    <color name="colorPrimaryDark">#0A2E0D</color>
+    <color name="colorSecondary">#A5D6A7</color>
+
+    <!-- Темно-серый графитовый фон -->
+    <color name="background_main">#1E1E1E</color>
+
+    <!-- Цвет выделения строки -->
+    <color name="selected_item">#453A2B</color>
+
+    <!-- Светлый текст для темной темы -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#AAAAAA</color>
+</resources>

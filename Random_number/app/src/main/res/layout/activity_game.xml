@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:background="@color/bg_warm">
+
+    <TextView
+        android:id="@+id/tvQuestion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ваше число меньше либо равно 50?"
+        android:textColor="@color/text_dark"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="40dp"/>
+
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnMore"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Больше"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:background="@drawable/bg_button"
+        android:textColor="@android:color/white"
+        android:layout_marginBottom="20dp"/>
+
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnLess"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Меньше или равно"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:background="@drawable/bg_button"
+        android:textColor="@android:color/white"/>
+
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnRestart"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Играть снова"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:background="@drawable/bg_button"
+        android:textColor="@android:color/white"
+        android:layout_marginTop="40dp"
+        android:visibility="gone" />
+
+</LinearLayout>

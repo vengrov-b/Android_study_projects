@@ -1,0 +1,21 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Основная тема приложения -->
+    <style name="Theme.CustomAdapterDemo" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="fontFamily">@font/rubik</item>
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryDark</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+
+        <item name="android:windowBackground">@color/background_main</item>
+        <item name="android:statusBarColor">@color/colorPrimaryDark</item>
+
+        <!-- Стиль для всплывающего меню (Сортировка) -->
+        <item name="popupMenuStyle">@style/PopupMenuStyle</item>
+    </style>
+
+    <!-- Стиль всплывающего меню (черный текст на белом фоне) -->
+    <style name="PopupMenuStyle" parent="Widget.MaterialComponents.PopupMenu">
+        <item name="android:popupBackground">#FFFFFF</item>
+        <item name="android:textColor">#000000</item>
+    </style>
+</resources>

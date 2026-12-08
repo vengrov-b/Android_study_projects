@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Теплый желто-зеленый фон (как мягкая весенняя листва) -->
+    <color name="bg_warm_green">#F2F7E6</color>
+
+    <!-- Темно-зеленый для основного текста (вместо черного, чтобы было мягче) -->
+    <color name="text_dark_green">#2E4A1F</color>
+
+    <!-- Яркий желто-зеленый (лаймовый) для акцентов и кнопки -->
+    <color name="accent_lime">#A8D953</color>
+
+    <!-- Цвет текста на кнопке (темный, чтобы читалось на светлом фоне) -->
+    <color name="text_on_accent">#1B2E11</color>
+
+    <!-- Цвет линии в поле ввода -->
+    <color name="line_color">#8CBA4A</color>
+</resources>

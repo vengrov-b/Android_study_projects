@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">Бронирование авиабилетов</string>
+
+    <string name="title_search">Поиск авиабилетов</string>
+
+    <string name="label_departure_city">Откуда</string>
+    <string name="label_arrival_city">Куда</string>
+    <string name="label_departure_date">Туда</string>
+    <string name="label_arrival_date">Обратно</string>
+
+    <string name="label_passengers">Кто полетит?</string>
+
+    <!-- Короткие подписи внутри рамок -->
+    <string name="label_adults_short">Кол-во</string>
+    <string name="label_children_short">Кол-во</string>
+    <string name="label_infants_short">Кол-во</string>
+
+    <!-- Полные подписи под полями -->
+    <string name="hint_full_adults">Взрослые</string>
+    <string name="hint_full_children">Дети\nдо 11-ти лет</string>
+    <string name="hint_full_infants">Младенцы\nдо 2-х лет</string>
+
+    <string name="btn_buy">Найти билеты</string>
+
+    <string name="error_same_city">Город вылета и прилета не могут совпадать!</string>
+    <string name="error_date_order">Дата прилета не может быть раньше даты вылета!</string>
+    <string name="error_empty_city">Выберите города вылета и прилета</string>
+    <string name="error_adults_limit">Количество взрослых должно быть от 1 до 40</string>
+    <string name="error_children_limit">Количество детей должно быть от 0 до 40</string>
+    <string name="error_infants_limit">Количество младенцев должно быть от 0 до 10</string>
+    <string name="error_total_limit">Общее количество пассажиров не может превышать 50</string>
+    <string name="error_infants_more_than_adults">Младенцев не может быть больше, чем взрослых</string>
+    <string name="error_empty_dates">Пожалуйста, выберите даты</string>
+    <string name="error_fix_form">Пожалуйста, исправьте ошибки в форме</string>
+
+    <string name="success_search">Поиск: %1$s → %2$s\nТуда: %3$s, Обратно: %4$s\nПассажиры: %5$d взр, %6$d дет, %7$d млд</string>
+
+    <string-array name="cities_array">
+        <item>Москва</item>
+        <item>Санкт-Петербург</item>
+        <item>Казань</item>
+        <item>Новосибирск</item>
+        <item>Екатеринбург</item>
+        <item>Сочи</item>
+    </string-array>
+</resources>

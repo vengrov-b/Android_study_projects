@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F0F0F0">
+
+    <!-- Строка 0 -->
+    <LinearLayout
+        android:layout_weight="1"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:orientation="horizontal">
+        <View android:id="@+id/t00" android:tag="00" android:layout_weight="1" android:layout_width="0dp" android:layout_height="match_parent" android:layout_margin="2dp" android:background="@color/dark" />
+        <View android:id="@+id/t01" android:tag="01" android:layout_weight="1" android:layout_width="0dp" android:layout_height="match_parent" android:layout_margin="2dp" android:background="@color/dark" />
+        <View android:id="@+id/t02" android:tag="02" android:layout_weight="1" android:layout_width="0dp" android:layout_height="match_parent" android:layout_margin="2dp" android:background="@color/dark" />
+        <View android:id="@+id/t03" android:tag="03" android:layout_weight="1" android:layout_width="0dp" android:layout_height="match_parent" android:layout_margin="2dp" android:background="@color/dark" />
+    </LinearLayout>
+
+    <!-- Строка 1 -->
+    <LinearLayout
+        android:layout_weight="1"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:orientation="horizontal">
+        <View android:id="@+id/t10" android:tag="10" android:layout_weight="1" android:layout_width="0dp" android:layout_height="match_parent" android:layout_margin="2dp" android:background="@color/dark" />
+        <View android:id="@+id/t11" android:tag="11" android:layout_weight="1" android:layout_width="0dp" android:layout_height="match_parent" android:layout_margin="2dp" android:background="@color/dark" />
+        <View android:id="@+id/t12" android:tag="12" android:layout_weight="1" android:layout_width="0dp" android:layout_height="match_parent" android:layout_margin="2dp" android:background="@color/dark" />
+        <View android:id="@+id/t13" android:tag="13" android:layout_weight="1" android:layout_width="0dp" android:layout_height="match_parent" android:layout_margin="2dp" android:background="@color/dark" />
+    </LinearLayout>
+
+    <!-- Строка 2 -->
+    <LinearLayout
+        android:layout_weight="1"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:orientation="horizontal">
+        <View android:id="@+id/t20" android:tag="20" android:layout_weight="1" android:layout_width="0dp" android:layout_height="match_parent" android:layout_margin="2dp" android:background="@color/dark" />
+        <View android:id="@+id/t21" android:tag="21" android:layout_weight="1" android:layout_width="0dp" android:layout_height="match_parent" android:layout_margin="2dp" android:background="@color/dark" />
+        <View android:id="@+id/t22" android:tag="22" android:layout_weight="1" android:layout_width="0dp" android:layout_height="match_parent" android:layout_margin="2dp" android:background="@color/dark" />
+        <View android:id="@+id/t23" android:tag="23" android:layout_weight="1" android:layout_width="0dp" android:layout_height="match_parent" android:layout_margin="2dp" android:background="@color/dark" />
+    </LinearLayout>
+
+    <!-- Строка 3 -->
+    <LinearLayout
+        android:layout_weight="1"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:orientation="horizontal">
+        <View android:id="@+id/t30" android:tag="30" android:layout_weight="1" android:layout_width="0dp" android:layout_height="match_parent" android:layout_margin="2dp" android:background="@color/dark" />
+        <View android:id="@+id/t31" android:tag="31" android:layout_weight="1" android:layout_width="0dp" android:layout_height="match_parent" android:layout_margin="2dp" android:background="@color/dark" />
+        <View android:id="@+id/t32" android:tag="32" android:layout_weight="1" android:layout_width="0dp" android:layout_height="match_parent" android:layout_margin="2dp" android:background="@color/dark" />
+        <View android:id="@+id/t33" android:tag="33" android:layout_weight="1" android:layout_width="0dp" android:layout_height="match_parent" android:layout_margin="2dp" android:background="@color/dark" />
+    </LinearLayout>
+
+    <!-- Кнопка "Новая игра" -->
+    <Button
+        android:id="@+id/new_game_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="НОВАЯ ИГРА"
+        android:layout_marginTop="16dp" />
+
+</LinearLayout>

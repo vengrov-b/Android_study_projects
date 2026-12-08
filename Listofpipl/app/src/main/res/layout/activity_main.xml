@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/colorBackground">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="10dp">
+
+        <!-- Фамилия -->
+        <EditText
+            android:id="@+id/etSurname"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="@string/hint_surname"
+            android:backgroundTint="@color/colorAccentLine"
+            android:inputType="textPersonName|textCapWords" />
+
+        <!-- Имя -->
+        <EditText
+            android:id="@+id/etName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="@string/hint_name"
+            android:backgroundTint="@color/colorAccentLine"
+            android:inputType="textPersonName|textCapWords" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnAddRandom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/btn_action_text"
+        android:backgroundTint="@color/colorButton"
+        android:textColor="@color/colorButtonText" />
+
+    <ListView
+        android:id="@+id/listView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="10dp"
+        android:divider="@color/colorDivider"
+        android:dividerHeight="1dp" />
+
+</LinearLayout>
