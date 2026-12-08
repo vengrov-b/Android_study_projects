@@ -1,7 +1,7 @@
 # Учебные проекты по Android OS
 
 * [AirLine_tickets](./AirLine_tickets) — приложение брониварование авиабилетов
-* [Calc](./Calc) — калькулятор
+* [Calc](./Calc) — простой калькулятор
 * [ColorTiles](./ColorTiles) — игра «Цветные плитки»
 * [CustomAdapter](./CustomAdapter) — работа с кастомным адаптером для списков
 * [Listofpipl](./Listofpipl) — список людей (контактная книжка)
