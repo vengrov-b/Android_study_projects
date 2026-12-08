@@ -1,4 +1,4 @@
-# Учебные проекты по Android
+# Учебные проекты по Android OS
 
 * [AirLine_tickets](./AirLine_tickets) — приложение брониварование авиабилетов
 * [Calc](./Calc) — калькулятор
